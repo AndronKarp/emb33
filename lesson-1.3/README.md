@@ -1,6 +1,7 @@
 # Beet Seed
 
 I = (Us - Uf) / R
+
 Us = 3.3 В
 
 | LED | Uf | R | I |
