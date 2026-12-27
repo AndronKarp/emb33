@@ -1,7 +1,7 @@
 #include <Arduino.h>
-
-#include <pins.hpp>
-#include <beet_seed.hpp>
+#include "pins.hpp"
+// #include "beet_seed.hpp"
+#include "beet_sprout.hpp"
 
 void setup() {
     pinMode(RED_LED_PIN, OUTPUT);
@@ -10,5 +10,6 @@ void setup() {
 }
 
 void loop() {
-    alternateSingleBlink();
+    // alternateBlink();
+    alternate_blink_series();
 }
