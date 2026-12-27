@@ -10,6 +10,6 @@ void setup() {
 }
 
 void loop() {
-    // alternateBlink();
+    // alternate_blink();
     alternate_blink_series();
 }

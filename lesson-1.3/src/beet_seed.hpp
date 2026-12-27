@@ -1,1 +1,1 @@
-void alternateSingleBlink();
+void alternate_blink();
